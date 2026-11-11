@@ -1,5 +1,85 @@
 export const articles = [
-  
+
+{
+  id: 25,
+  title: "Recupero crediti: quando conviene agire per via giudiziale",
+  date: "10 Novembre 2026",
+  meta: "Recupero crediti: scopri quando conviene agire per via giudiziale, quali elementi valutare e quando ricorrere al decreto ingiuntivo.",
+  description: "Recupero crediti: scopri quando conviene agire per via giudiziale, quali elementi valutare e quando ricorrere al decreto ingiuntivo.",
+  image: "/images/articles/recupero-crediti1.png",
+ imageCard: "/images/cards/recupero-crediti1.png",
+  alt: "Illustrazione sul recupero crediti per via giudiziale",
+  content: `
+<h2>Recupero crediti: quando conviene agire per via giudiziale</h2>
+
+<p>
+Quando un debitore non provvede al pagamento di una somma dovuta, il creditore può trovarsi nella necessità di valutare quale sia il percorso più efficace per tutelare il proprio credito.
+</p>
+
+<p>
+Dopo un primo tentativo di recupero in via stragiudiziale, può essere necessario prendere in considerazione l’azione giudiziale. La scelta del momento in cui intervenire è importante, perché ritardare eccessivamente può rendere più difficile il recupero.
+</p>
+
+<h3>Quando valutare l’azione giudiziale</h3>
+
+<p>
+Il ricorso alla via giudiziale può essere valutato quando i solleciti, le comunicazioni formali o le trattative con il debitore non hanno prodotto risultati.
+</p>
+
+<p>
+Prima di procedere è comunque importante verificare la documentazione relativa al credito e la posizione del debitore.
+</p>
+
+<h3>Quali elementi considerare</h3>
+
+<p>
+La scelta di procedere giudizialmente deve tenere conto di diversi fattori, tra cui:
+</p>
+
+<ul>
+<li>l’importo del credito</li>
+<li>la documentazione disponibile</li>
+<li>la scadenza dell’obbligazione</li>
+<li>eventuali contestazioni del debitore</li>
+<li>la situazione economica e patrimoniale del debitore</li>
+</ul>
+
+<p>
+Una valutazione complessiva permette di individuare il percorso più adeguato alla situazione concreta.
+</p>
+
+<h3>Gli strumenti giudiziali</h3>
+
+<p>
+A seconda delle caratteristiche del credito possono essere utilizzati diversi strumenti previsti dall’ordinamento.
+</p>
+
+<p>
+Tra questi può rientrare il decreto ingiuntivo, quando ricorrono i relativi presupposti. Se il debitore non adempie, possono inoltre essere valutate le successive procedure esecutive.
+</p>
+
+<h3>Perché è importante intervenire tempestivamente</h3>
+
+<p>
+Il trascorrere del tempo può incidere sulle possibilità concrete di recuperare un credito.
+</p>
+
+<p>
+Intervenire tempestivamente consente di valutare prima le diverse possibilità e di evitare che la posizione del debitore diventi ulteriormente compromessa.
+</p>
+
+<h3>Come scegliere la strategia più adatta</h3>
+
+<p>
+Non esiste una procedura valida per ogni situazione. Ogni credito deve essere valutato considerando la sua natura, la documentazione disponibile e le caratteristiche del rapporto con il debitore.
+</p>
+
+<p>
+Una valutazione professionale permette di individuare gli strumenti più adeguati e di gestire il recupero del credito in modo strutturato.
+</p>
+`
+},
+
   {
   id: 24,
   title: "Errore diagnostico: quando nasce la responsabilità medica",
