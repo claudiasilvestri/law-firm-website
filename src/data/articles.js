@@ -1,4 +1,69 @@
 export const articles = [
+  {
+  id: 26,
+  title: "Inadempimento contrattuale: quando è possibile chiedere il risarcimento del danno",
+  date: "30 Novembre 2026",
+  meta: "Quando è possibile chiedere il risarcimento per inadempimento contrattuale? Scopri quali danni valutare e quali prove conservare.",
+  description: "Quando è possibile chiedere il risarcimento per inadempimento contrattuale? Scopri quali danni valutare e quali prove conservare.",
+  image: "/images/articles/risarcimento-danno-inadempimento.png",
+  imageCard: "/images/cards/risarcimento-danno-inadempimento.png",
+  alt: "Illustrazione di un contratto e del risarcimento del danno da inadempimento",
+  content: `
+    <h2>Inadempimento contrattuale: quando è possibile chiedere il risarcimento del danno</h2>
+
+    <p>Quando una delle parti non rispetta gli obblighi previsti da un contratto, l’inadempimento può provocare conseguenze economiche e generare una controversia. In determinate situazioni, oltre a chiedere l’adempimento o la risoluzione del contratto, la parte danneggiata può valutare la richiesta di risarcimento dei danni.</p>
+
+    <h3>Quando si verifica un inadempimento</h3>
+
+    <p>L’inadempimento può consistere nella mancata esecuzione della prestazione dovuta oppure in un’esecuzione non conforme agli obblighi previsti dal contratto.</p>
+
+    <p>La situazione deve essere valutata considerando il contenuto dell’accordo e le circostanze concrete.</p>
+
+    <h3>Quali conseguenze può avere</h3>
+
+    <p>Un inadempimento può provocare diverse conseguenze per la parte che subisce la violazione.</p>
+
+    <p>Ad esempio:</p>
+
+    <ul>
+      <li>perdite economiche</li>
+      <li>costi aggiuntivi</li>
+      <li>ritardi nell’attività</li>
+      <li>impossibilità di utilizzare beni o servizi</li>
+      <li>ulteriori conseguenze derivanti dalla mancata prestazione</li>
+    </ul>
+
+    <p>Per valutare un eventuale risarcimento è necessario verificare il rapporto tra l’inadempimento e il danno subito.</p>
+
+    <h3>Quando può essere richiesto il risarcimento</h3>
+
+    <p>La possibilità di ottenere il risarcimento dipende dalla situazione concreta e dalla sussistenza dei presupposti previsti dalla legge.</p>
+
+    <p>È necessario dimostrare il danno e collegarlo all’inadempimento della controparte, valutando anche la documentazione disponibile.</p>
+
+    <h3>La documentazione da raccogliere</h3>
+
+    <p>In caso di controversia è importante conservare il contratto e tutta la documentazione relativa al rapporto.</p>
+
+    <p>Possono essere utili, ad esempio:</p>
+
+    <ul>
+      <li>comunicazioni tra le parti</li>
+      <li>fatture</li>
+      <li>ordini e documenti di consegna</li>
+      <li>contestazioni</li>
+      <li>prove delle conseguenze economiche subite</li>
+    </ul>
+
+    <p>Una documentazione completa facilita la valutazione della situazione.</p>
+
+    <h3>Come tutelarsi</h3>
+
+    <p>Quando si verifica un inadempimento è importante intervenire tempestivamente.</p>
+
+    <p>L’analisi del contratto e della documentazione permette di valutare se sia preferibile richiedere l’adempimento, utilizzare una diffida, chiedere la risoluzione del contratto o agire per ottenere il risarcimento dei danni.</p>
+  `
+},
 
 {
   id: 25,
