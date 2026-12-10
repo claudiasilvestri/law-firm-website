@@ -1,4 +1,60 @@
 export const articles = [
+
+  {
+  id: 27,
+  title: "Crisi d’impresa: come riconoscere i primi segnali di difficoltà",
+  date: "10 Dicembre 2026",
+  meta: "Come riconoscere i primi segnali della crisi d’impresa? Scopri quali indicatori monitorare e perché intervenire tempestivamente può fare la differenza.",
+  description: "Come riconoscere i primi segnali della crisi d’impresa? Scopri quali indicatori monitorare e perché intervenire tempestivamente può fare la differenza.",
+  image: "/images/articles/segnali-crisi-impresa.png",
+  imageCard: "/images/cards/segnali-crisi-impresa.png",
+  alt: "Illustrazione dei primi segnali di difficoltà economica e finanziaria di un'impresa",
+  content: `
+    <p>Le difficoltà economiche e finanziarie possono manifestarsi gradualmente e, se non vengono affrontate per tempo, possono compromettere la stabilità dell’impresa.</p>
+
+    <p>Riconoscere i primi segnali di difficoltà consente di valutare tempestivamente le possibili soluzioni e di intervenire prima che la situazione diventi più complessa.</p>
+
+    <h3>I primi segnali della crisi</h3>
+
+    <p>Tra i segnali che possono indicare una situazione di difficoltà vi sono:</p>
+
+    <ul>
+      <li>ritardi nei pagamenti;</li>
+      <li>riduzione della liquidità;</li>
+      <li>difficoltà nel rispettare le scadenze;</li>
+      <li>aumento dei debiti;</li>
+      <li>tensioni nei rapporti con fornitori e creditori;</li>
+      <li>riduzione dei ricavi o della capacità operativa.</li>
+    </ul>
+
+    <p>La presenza di uno di questi elementi non significa necessariamente che l’impresa sia insolvente, ma può rendere opportuno un approfondimento.</p>
+
+    <h3>Perché intervenire tempestivamente</h3>
+
+    <p>Affrontare le difficoltà nelle fasi iniziali permette di avere maggiori possibilità di individuare soluzioni adeguate.</p>
+
+    <p>Al contrario, attendere che la situazione peggiori può ridurre le alternative disponibili e rendere più difficile la continuità dell’attività.</p>
+
+    <h3>Analizzare la situazione dell’impresa</h3>
+
+    <p>Una corretta valutazione richiede di esaminare la situazione economica, finanziaria e patrimoniale dell’impresa.</p>
+
+    <p>È importante considerare l’ammontare dei debiti, le scadenze, la liquidità disponibile e le prospettive future dell’attività.</p>
+
+    <h3>Gli strumenti per affrontare la difficoltà</h3>
+
+    <p>In base alla situazione concreta possono essere valutati diversi strumenti previsti dall’ordinamento.</p>
+
+    <p>Tra questi rientrano percorsi di negoziazione con i creditori e strumenti destinati alla ristrutturazione dell’indebitamento e al risanamento dell’impresa, quando esistono concrete prospettive di continuità.</p>
+
+    <h3>Il ruolo della consulenza</h3>
+
+    <p>Una valutazione professionale nelle prime fasi della difficoltà può consentire di individuare tempestivamente i problemi e analizzare le possibili soluzioni.</p>
+
+    <p>Intervenire per tempo permette di affrontare la situazione in modo più strutturato e di valutare le alternative disponibili per la tutela dell’impresa.</p>
+  `
+},
+
   {
   id: 26,
   title: "Inadempimento contrattuale: quando è possibile chiedere il risarcimento del danno",
